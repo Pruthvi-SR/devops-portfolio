@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pruthvi's developer and DevOps learning portfolio.">
+  <title>Pruthvi | Developer & DevOps Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="logo" href="#home">Pruthvi<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" type="button"
+      aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HOME SECTION -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+    <h1>Hello, I'm <span>Pruthvi</span></h1>
+    <h2>Developer & DevOps Enthusiast</h2>
+
+    <p class="hero-description">
+      I am passionate about software development, automation and building useful
+      applications. I enjoy learning new technologies, working on practical projects
+      and improving my problem-solving skills.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary-btn">Explore Projects →</a>
+      <a href="#contact" class="btn secondary-btn">Contact Me</a>
+    </div>
+
+    <div class="hero-meta">
+      <span><i class="status-dot"></i> Open to learning and opportunities</span>
+      <span>Based in India</span>
+    </div>
+  </div>
+
+  <aside class="hero-card">
+    <div class="profile-circle">P</div>
+    <p class="card-kicker">HELLO, I'M</p>
+    <h2>Pruthvi</h2>
+    <p>Postgraduate Student</p>
+    <div class="profile-divider"></div>
+    <div class="profile-focus">
+      <span>INTERESTS</span>
+      <strong>Web Development · DevOps · Automation</strong>
+    </div>
+  </aside>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+  <div class="section-heading">
+    <p class="eyebrow">GET TO KNOW ME</p>
+    <h2 class="section-title">About <span>Me</span></h2>
+    <p class="section-intro">A little about my learning journey and what I enjoy building.</p>
+  </div>
+
+  <div class="about-layout">
+    <article class="about-card">
+      <h3>My Introduction</h3>
+      <p>
+        Hello! I am Pruthvi, a postgraduate student interested in software
+        development and DevOps engineering. I am exploring Git, GitHub, CI/CD
+        pipelines and web development. My goal is to build real-world applications,
+        understand development workflows and continuously improve my technical skills.
+      </p>
+      <p>
+        I believe in learning by doing. Each project helps me practise new concepts,
+        solve problems and become more confident as a developer.
+      </p>
+    </article>
+
+    <div class="about-highlights">
+      <div class="highlight-card">
+        <span class="highlight-icon">🎯</span>
+        <div><h3>My Goal</h3><p>Grow as a developer and learn industry practices.</p></div>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-icon">🛠️</span>
+        <div><h3>My Approach</h3><p>Build, test, improve and keep learning.</p></div>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-icon">🌱</span>
+        <div><h3>Currently Learning</h3><p>GitHub workflows, CI/CD and deployment basics.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="section section-alt" id="skills">
+  <div class="section-heading">
+    <p class="eyebrow">WHAT I AM LEARNING</p>
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <p class="section-intro">Select a skill card to see a short explanation and open its details page.</p>
+  </div>
+
+  <div class="skills-grid">
+    <button class="skill-card" type="button" data-skill="html">
+      <span class="skill-icon">🌐</span>
+      <h3>HTML</h3>
+      <p>Web page structure</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+
+    <button class="skill-card" type="button" data-skill="css">
+      <span class="skill-icon">🎨</span>
+      <h3>CSS</h3>
+      <p>Layouts and styling</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+
+    <button class="skill-card" type="button" data-skill="javascript">
+      <span class="skill-icon">💻</span>
+      <h3>JavaScript</h3>
+      <p>Web interactivity</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+
+    <button class="skill-card" type="button" data-skill="git">
+      <span class="skill-icon">🔧</span>
+      <h3>Git</h3>
+      <p>Version control</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+
+    <button class="skill-card" type="button" data-skill="github">
+      <span class="skill-icon">🐙</span>
+      <h3>GitHub</h3>
+      <p>Code hosting and collaboration</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+
+    <button class="skill-card" type="button" data-skill="devops">
+      <span class="skill-icon">🚀</span>
+      <h3>DevOps</h3>
+      <p>CI/CD fundamentals</p>
+      <span class="card-action">Explore skill →</span>
+    </button>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="section" id="projects">
+  <div class="section-heading">
+    <p class="eyebrow">MY RECENT WORK</p>
+    <h2 class="section-title">Featured <span>Projects</span></h2>
+    <p class="section-intro">Choose a project to view its overview and technologies.</p>
+  </div>
+
+  <div class="projects-grid">
+    <button type="button" class="project-card" data-project="portfolio">
+      <div class="project-topline">
+        <span class="project-icon">🚀</span>
+        <span class="project-type">WEB & DEVOPS</span>
+      </div>
+      <h3>DevOps Portfolio</h3>
+      <p>
+        A responsive personal portfolio website designed to showcase skills
+        and projects, with a planned automated workflow using GitHub Actions.
+      </p>
+      <div class="tags">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>GitHub Actions</span>
+      </div>
+      <span class="card-action">View project details →</span>
+    </button>
+
+    <button type="button" class="project-card" data-project="iot">
+      <div class="project-topline">
+        <span class="project-icon">📡</span>
+        <span class="project-type">MACHINE LEARNING</span>
+      </div>
+      <h3>IoT Sensor Detection</h3>
+      <p>
+        An IoT sensor monitoring application that uses machine learning to
+        identify sensor data conditions, with a Flask backend and React dashboard.
+      </p>
+      <div class="tags">
+        <span>Python</span><span>Scikit-learn</span>
+        <span>Flask</span><span>React</span>
+      </div>
+      <span class="card-action">View project details →</span>
+    </button>
+  </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section class="section section-alt" id="education">
+  <div class="section-heading">
+    <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+    <h2 class="section-title">My <span>Education</span></h2>
+    <p class="section-intro">My learning journey in computer applications.</p>
+  </div>
+
+  <div class="education-list">
+    <article class="education-card">
+      <span class="education-mark">01</span>
+      <div>
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>Currently pursuing</p>
+      </div>
+      <span class="education-status">In progress</span>
+    </article>
+
+    <article class="education-card">
+      <span class="education-mark">02</span>
+      <div>
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>University of Mysore · 2022–2025</p>
+      </div>
+      <span class="education-status">Completed</span>
+    </article>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section" id="contact">
+  <div class="section-heading">
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <p class="section-intro">Have an opportunity, project idea or suggestion? Feel free to connect.</p>
+  </div>
+
+  <div class="contact-card">
+    <div class="contact-icon">✉️</div>
+    <h3>Let's start a conversation</h3>
+    <p>I would be happy to connect, exchange ideas and learn from new opportunities.</p>
+
+    <!-- Replace this placeholder with your actual email -->
+    <a href="mailto:your-email@example.com" class="btn primary-btn">
+      Send Me an Email ↗
+    </a>
+
+    <a class="github-profile" href="https://github.com/Pruthvi-SR"
+       target="_blank" rel="noopener noreferrer">
+      🐙 Visit My GitHub Profile ↗
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Pruthvi | Developer & DevOps Portfolio</p>
+  <p>Learning · Building · Improving</p>
+</footer>
+
+<!-- SKILL POPUP -->
+<div class="modal-overlay" id="skillModal" role="dialog"
+     aria-modal="true" aria-labelledby="skillTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeSkill" type="button"
+      aria-label="Close dialog">&times;</button>
+    <div class="modal-icon" id="skillIcon">🌐</div>
+    <p class="eyebrow">SKILL OVERVIEW</p>
+    <h2 id="skillTitle">HTML</h2>
+    <p id="skillDescription"></p>
+    <div class="modal-buttons">
+      <a href="skill-details.html?skill=html"
+         class="btn primary-btn" id="skillLearnMore">Learn More →</a>
+      <button class="btn secondary-btn" id="closeSkillBottom" type="button">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT POPUP -->
+<div class="modal-overlay" id="projectModal" role="dialog"
+     aria-modal="true" aria-labelledby="projectTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeProject" type="button"
+      aria-label="Close dialog">&times;</button>
+    <div class="modal-icon" id="projectIcon">🚀</div>
+    <p class="eyebrow">PROJECT OVERVIEW</p>
+    <h2 id="projectTitle">Project Name</h2>
+    <p id="projectDescription"></p>
+    <h3 class="project-tech-heading">Technologies Used</h3>
+    <div class="tags modal-tags" id="projectTechnologies"></div>
+    <div class="modal-buttons">
+      <a href="project-details.html?project=portfolio"
+         class="btn primary-btn" id="projectLearnMore">Learn More →</a>
+      <button class="btn secondary-btn" id="closeProjectBottom" type="button">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // MOBILE NAVIGATION
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.textContent = isOpen ? "×" : "☰";
+  });
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("active");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    });
+  });
+
+  // AUTOMATIC COPYRIGHT YEAR
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // SKILL INFORMATION
+  const skills = {
+    html: {
+      title: "HTML",
+      icon: "🌐",
+      description: "HTML (HyperText Markup Language) provides the structure and meaning of web page content using elements such as headings, paragraphs, links, images and forms."
+    },
+    css: {
+      title: "CSS",
+      icon: "🎨",
+      description: "CSS (Cascading Style Sheets) controls the visual presentation of web pages, including colors, spacing, layouts, responsive design and animations."
+    },
+    javascript: {
+      title: "JavaScript",
+      icon: "💻",
+      description: "JavaScript adds behaviour and interactivity to websites, such as responding to clicks, validating forms and updating page content."
+    },
+    git: {
+      title: "Git",
+      icon: "🔧",
+      description: "Git is a version control system that records changes to files and helps developers work safely with different versions of a project."
+    },
+    github: {
+      title: "GitHub",
+      icon: "🐙",
+      description: "GitHub hosts Git repositories online and supports collaboration through commits, branches, pull requests and issues."
+    },
+    devops: {
+      title: "DevOps",
+      icon: "🚀",
+      description: "DevOps brings development and operations practices together. Automation and CI/CD help teams build, test and deliver software more consistently."
+    }
+  };
+
+  // PROJECT INFORMATION
+  const projects = {
+    portfolio: {
+      title: "DevOps Portfolio",
+      icon: "🚀",
+      description: "A responsive personal portfolio website created to present my profile, skills and projects. The project is being prepared for source control and an automated build/deployment workflow using GitHub Actions.",
+      technologies: ["HTML", "CSS", "JavaScript", "Git", "GitHub", "GitHub Actions"]
+    },
+    iot: {
+      title: "IoT Sensor Detection",
+      icon: "📡",
+      description: "An IoT sensor monitoring application that uses machine learning to identify sensor data conditions. It includes a Flask backend and a React dashboard.",
+      technologies: ["Python", "Pandas", "Scikit-learn", "Random Forest", "Flask", "React"]
+    }
+  };
+
+  const skillModal = document.getElementById("skillModal");
+  const projectModal = document.getElementById("projectModal");
+
+  function openModal(modal) {
+    modal.classList.add("show");
+    document.body.classList.add("modal-open");
+    modal.querySelector(".modal-close").focus();
+  }
+
+  function closeModal(modal) {
+    modal.classList.remove("show");
+    if (!document.querySelector(".modal-overlay.show")) {
+      document.body.classList.remove("modal-open");
+    }
+  }
+
+  // SKILL CARD BUTTONS
+  document.querySelectorAll(".skill-card").forEach(card => {
+    card.addEventListener("click", () => {
+      const key = card.dataset.skill;
+      const data = skills[key];
+      if (!data) return;
+
+      document.getElementById("skillTitle").textContent = data.title;
+      document.getElementById("skillIcon").textContent = data.icon;
+      document.getElementById("skillDescription").textContent = data.description;
+      document.getElementById("skillLearnMore").href =
+        "skill-details.html?skill=" + encodeURIComponent(key);
+
+      openModal(skillModal);
+    });
+  });
+
+  // PROJECT CARD BUTTONS
+  document.querySelectorAll(".project-card").forEach(card => {
+    card.addEventListener("click", () => {
+      const key = card.dataset.project;
+      const data = projects[key];
+      if (!data) return;
+
+      document.getElementById("projectIcon").textContent = data.icon;
+      document.getElementById("projectTitle").textContent = data.title;
+      document.getElementById("projectDescription").textContent = data.description;
+
+      const techContainer = document.getElementById("projectTechnologies");
+      techContainer.replaceChildren();
+
+      data.technologies.forEach(technology => {
+        const tag = document.createElement("span");
+        tag.textContent = technology;
+        techContainer.appendChild(tag);
+      });
+
+      document.getElementById("projectLearnMore").href =
+        "project-details.html?project=" + encodeURIComponent(key);
+
+      openModal(projectModal);
+    });
+  });
+
+  // CLOSE POPUPS
+  document.getElementById("closeSkill").addEventListener("click", () => closeModal(skillModal));
+  document.getElementById("closeSkillBottom").addEventListener("click", () => closeModal(skillModal));
+  document.getElementById("closeProject").addEventListener("click", () => closeModal(projectModal));
+  document.getElementById("closeProjectBottom").addEventListener("click", () => closeModal(projectModal));
+
+  [skillModal, projectModal].forEach(modal => {
+    modal.addEventListener("click", event => {
+      if (event.target === modal) closeModal(modal);
+    });
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      closeModal(skillModal);
+      closeModal(projectModal);
+    }
+  });
+</script>
+
+</body>
+</html>

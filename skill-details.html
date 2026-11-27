@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="details-container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+        <h1 id="skillTitle">Skill Details</h1>
+        <p id="skillDescription">
+            Learn more about this skill.
+        </p>
+
+        <h2>What I Know</h2>
+        <ul class="details-list" id="skillList"></ul>
+    </div>
+
+    <script>
+        const skills = {
+            html: {
+                title: "HTML",
+                description: "HTML is used to create the structure of web pages.",
+                points: ["HTML elements and tags", "Forms and tables", "Page structure"]
+            },
+            css: {
+                title: "CSS",
+                description: "CSS is used to style and design web pages.",
+                points: ["Colors and fonts", "Layouts and spacing", "Responsive design"]
+            },
+            javascript: {
+                title: "JavaScript",
+                description: "JavaScript adds interactivity to websites.",
+                points: ["Variables and functions", "Events", "DOM manipulation"]
+            },
+            git: {
+                title: "Git",
+                description: "Git is a version control system.",
+                points: ["Repository management", "Commit changes", "Version tracking"]
+            },
+            github: {
+                title: "GitHub",
+                description: "GitHub is used to host and share code.",
+                points: ["Create repositories", "Push code", "Manage projects"]
+            },
+            devops: {
+                title: "DevOps",
+                description: "DevOps combines development and operations.",
+                points: ["DevOps fundamentals", "Automation basics", "CI/CD concepts"]
+            }
+        };
+
+        const selectedSkill =
+            new URLSearchParams(window.location.search).get("skill") || "html";
+
+        const skill = skills[selectedSkill] || skills.html;
+
+        document.getElementById("skillTitle").textContent = skill.title;
+        document.getElementById("skillDescription").textContent = skill.description;
+
+        const list = document.getElementById("skillList");
+
+        skill.points.forEach(point => {
+            const item = document.createElement("li");
+            item.textContent = point;
+            list.appendChild(item);
+        });
+    </script>
+
+</body>
+</html>

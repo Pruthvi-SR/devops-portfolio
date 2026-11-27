@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="details-container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+
+        <h1 id="projectTitle">Project Details</h1>
+        <p id="projectDescription"></p>
+
+        <h2>Technologies Used</h2>
+        <ul class="details-list" id="projectTechnologies"></ul>
+
+        <h2>Project Features</h2>
+        <ul class="details-list" id="projectFeatures"></ul>
+    </div>
+
+    <script>
+        const projects = {
+            portfolio: {
+                title: "DevOps Portfolio Website",
+                description: "A personal portfolio website created to showcase my skills, projects and contact information.",
+                technologies: ["HTML", "CSS", "JavaScript", "Git", "GitHub"],
+                features: [
+                    "Personal introduction",
+                    "Skills section",
+                    "Project details",
+                    "Contact information",
+                    "Responsive design"
+                ]
+            },
+            iot: {
+                title: "IoT Sensor Detection",
+                description: "A project that uses machine learning to detect unusual patterns in IoT sensor data.",
+                technologies: ["Python", "Flask", "React", "Machine Learning"],
+                features: [
+                    "Sensor data analysis",
+                    "Machine learning detection",
+                    "Dashboard visualization",
+                    "Alert functionality"
+                ]
+            }
+        };
+
+        const selectedProject =
+            new URLSearchParams(window.location.search).get("project") || "portfolio";
+
+        const project = projects[selectedProject] || projects.portfolio;
+
+        document.getElementById("projectTitle").textContent = project.title;
+        document.getElementById("projectDescription").textContent = project.description;
+
+        function addItems(elementId, items) {
+            const list = document.getElementById(elementId);
+
+            items.forEach(item => {
+                const li = document.createElement("li");
+                li.textContent = item;
+                list.appendChild(li);
+            });
+        }
+
+        addItems("projectTechnologies", project.technologies);
+        addItems("projectFeatures", project.features);
+    </script>
+
+</body>
+</html>
